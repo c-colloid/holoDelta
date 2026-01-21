@@ -247,7 +247,7 @@ msgstr "リセット"
 
 #: Scenes/board.tscn
 msgid "STEP2"
-msgstr "ドロー"
+msgstr "手札"
 
 #: Scenes/board.tscn
 msgid "STEP3"
@@ -259,11 +259,11 @@ msgstr "メイン"
 
 #: Scenes/board.tscn
 msgid "STEP5"
-msgstr "パフォ"
+msgstr "パフォーマンス"
 
 #: Scenes/board.tscn
 msgid "STEP6"
-msgstr "終了"
+msgstr "エンド"
 
 #: Scenes/board.tscn
 msgid "SIDEBAR_CHAT"
